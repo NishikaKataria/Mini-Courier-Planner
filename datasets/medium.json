@@ -1,0 +1,323 @@
+{
+    "capacity": 30,
+    "depot": "Depot",
+    "parcels": [
+        {
+            "id": "P1",
+            "weight": 3,
+            "priority": 1,
+            "deadline": 9,
+            "destination": "C1"
+        },
+        {
+            "id": "P2",
+            "weight": 5,
+            "priority": 4,
+            "deadline": 5,
+            "destination": "C2"
+        },
+        {
+            "id": "P3",
+            "weight": 3,
+            "priority": 9,
+            "deadline": 3,
+            "destination": "C3"
+        },
+        {
+            "id": "P4",
+            "weight": 8,
+            "priority": 1,
+            "deadline": 1,
+            "destination": "C4"
+        },
+        {
+            "id": "P5",
+            "weight": 3,
+            "priority": 4,
+            "deadline": 8,
+            "destination": "C5"
+        },
+        {
+            "id": "P6",
+            "weight": 10,
+            "priority": 10,
+            "deadline": 1,
+            "destination": "C6"
+        },
+        {
+            "id": "P7",
+            "weight": 10,
+            "priority": 4,
+            "deadline": 18,
+            "destination": "C7"
+        },
+        {
+            "id": "P8",
+            "weight": 8,
+            "priority": 4,
+            "deadline": 15,
+            "destination": "C8"
+        },
+        {
+            "id": "P9",
+            "weight": 6,
+            "priority": 1,
+            "deadline": 6,
+            "destination": "C9"
+        },
+        {
+            "id": "P10",
+            "weight": 8,
+            "priority": 6,
+            "deadline": 9,
+            "destination": "C10"
+        },
+        {
+            "id": "P11",
+            "weight": 4,
+            "priority": 4,
+            "deadline": 11,
+            "destination": "C11"
+        },
+        {
+            "id": "P12",
+            "weight": 3,
+            "priority": 2,
+            "deadline": 13,
+            "destination": "C12"
+        },
+        {
+            "id": "P13",
+            "weight": 3,
+            "priority": 6,
+            "deadline": 12,
+            "destination": "C13"
+        },
+        {
+            "id": "P14",
+            "weight": 6,
+            "priority": 1,
+            "deadline": 15,
+            "destination": "C14"
+        },
+        {
+            "id": "P15",
+            "weight": 10,
+            "priority": 2,
+            "deadline": 13,
+            "destination": "C15"
+        }
+    ],
+    "edges": [
+        [
+            "Depot",
+            "C1",
+            3
+        ],
+        [
+            "C1",
+            "C2",
+            10
+        ],
+        [
+            "C2",
+            "C3",
+            6
+        ],
+        [
+            "C3",
+            "C4",
+            15
+        ],
+        [
+            "C4",
+            "C5",
+            12
+        ],
+        [
+            "C5",
+            "C6",
+            11
+        ],
+        [
+            "C6",
+            "C7",
+            15
+        ],
+        [
+            "C7",
+            "C8",
+            7
+        ],
+        [
+            "C8",
+            "C9",
+            11
+        ],
+        [
+            "C9",
+            "C10",
+            5
+        ],
+        [
+            "C10",
+            "C11",
+            13
+        ],
+        [
+            "C11",
+            "C12",
+            3
+        ],
+        [
+            "C12",
+            "C13",
+            2
+        ],
+        [
+            "C13",
+            "C14",
+            12
+        ],
+        [
+            "C14",
+            "C15",
+            5
+        ],
+        [
+            "Depot",
+            "C9",
+            13
+        ],
+        [
+            "Depot",
+            "C10",
+            10
+        ],
+        [
+            "Depot",
+            "C13",
+            7
+        ],
+        [
+            "Depot",
+            "C15",
+            16
+        ],
+        [
+            "C1",
+            "C10",
+            3
+        ],
+        [
+            "C1",
+            "C13",
+            20
+        ],
+        [
+            "C2",
+            "C9",
+            19
+        ],
+        [
+            "C3",
+            "C5",
+            17
+        ],
+        [
+            "C3",
+            "C6",
+            3
+        ],
+        [
+            "C3",
+            "C8",
+            7
+        ],
+        [
+            "C3",
+            "C11",
+            14
+        ],
+        [
+            "C4",
+            "C8",
+            19
+        ],
+        [
+            "C4",
+            "C13",
+            2
+        ],
+        [
+            "C5",
+            "C9",
+            5
+        ],
+        [
+            "C5",
+            "C14",
+            7
+        ],
+        [
+            "C6",
+            "C10",
+            12
+        ],
+        [
+            "C6",
+            "C12",
+            13
+        ],
+        [
+            "C7",
+            "C9",
+            20
+        ],
+        [
+            "C7",
+            "C11",
+            17
+        ],
+        [
+            "C7",
+            "C15",
+            17
+        ],
+        [
+            "C8",
+            "C11",
+            18
+        ],
+        [
+            "C8",
+            "C14",
+            19
+        ],
+        [
+            "C10",
+            "C14",
+            4
+        ],
+        [
+            "C11",
+            "C14",
+            9
+        ],
+        [
+            "C11",
+            "C15",
+            3
+        ],
+        [
+            "C12",
+            "C14",
+            3
+        ],
+        [
+            "C13",
+            "C15",
+            9
+        ]
+    ]
+}

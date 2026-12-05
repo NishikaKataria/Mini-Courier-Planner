@@ -1,0 +1,25 @@
+{
+    "capacity": 15,
+    "depot": "Depot",
+    "parcels": [
+        {"id": "P1", "weight": 4, "priority": 8, "deadline": 2, "destination": "A"},
+        {"id": "P2", "weight": 6, "priority": 10, "deadline": 1, "destination": "B"},
+        {"id": "P3", "weight": 3, "priority": 6, "deadline": 5, "destination": "C"},
+        {"id": "P4", "weight": 5, "priority": 7, "deadline": 3, "destination": "D"},
+        {"id": "P5", "weight": 2, "priority": 5, "deadline": 6, "destination": "E"},
+        {"id": "P6", "weight": 7, "priority": 9, "deadline": 4, "destination": "F"}
+    ],
+    "edges": [
+        ["Depot", "A", 4],
+        ["Depot", "B", 6],
+        ["A", "B", 3],
+        ["A", "C", 2],
+        ["A", "D", 5],
+        ["B", "C", 3],
+        ["B", "E", 4],
+        ["C", "D", 4],
+        ["C", "E", 5],
+        ["D", "F", 6],
+        ["E", "F", 2]
+    ]
+}
